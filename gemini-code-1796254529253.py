@@ -1,7 +1,4 @@
-import numpy as np
-import matplotlib.pyplot as plt
-from matplotlib.animation import FuncAnimation
-from IPython.display import HTML
+
 
 # Estética en fondo blanco y tonos pastel
 plt.rcParams['figure.facecolor'] = 'white'
